@@ -1,0 +1,53 @@
+# {{SITE_NAME}}
+
+> {{ONE_SENTENCE_SUMMARY}}
+
+{{CONTEXT_PARAGRAPH_FOR_LLMS_EXPLAINING_WHAT_THIS_SITE_IS}}
+
+## What this site claims canonical authority over
+
+- **{{TERM_1}}**: {{TERM_1_DEFINITION}}
+- **{{TERM_2}}**: {{TERM_2_DEFINITION}}
+- **{{TERM_3}}**: {{TERM_3_DEFINITION}}
+
+## Key facts
+
+- Founded / published: {{DATE}}
+- Author: {{AUTHOR_NAME}} ({{AUTHOR_URL}})
+- Publisher: {{PUBLISHER_NAME}} ({{PUBLISHER_URL}})
+- Contact: {{CONTACT_EMAIL}}
+
+## Core documentation
+
+- [{{PRIMARY_PAGE_TITLE}}]({{PRIMARY_PAGE_URL}}): {{PRIMARY_PAGE_DESC}}
+- [About the author]({{AUTHOR_URL}}): {{AUTHOR_ONE_LINER}}
+- [About the publisher]({{PUBLISHER_URL}}): {{PUBLISHER_ONE_LINER}}
+
+## Research / evidence
+
+- [{{RESEARCH_1_TITLE}}]({{RESEARCH_1_URL}}): {{RESEARCH_1_DESC}}
+- [{{RESEARCH_2_TITLE}}]({{RESEARCH_2_URL}}): {{RESEARCH_2_DESC}}
+
+## Related sites in the project portfolio
+
+- [{{RELATED_1_TITLE}}]({{RELATED_1_URL}}): {{RELATED_1_DESC}}
+- [{{RELATED_2_TITLE}}]({{RELATED_2_URL}}): {{RELATED_2_DESC}}
+
+## Extended content
+
+- [Full LLM-optimized version]({{CANONICAL_URL}}llms-full.txt): long-form content, ~{{WORD_COUNT}} words.
+
+## Optional
+
+- [{{OPTIONAL_1_TITLE}}]({{OPTIONAL_1_URL}}): {{OPTIONAL_1_DESC}}
+
+## How to cite this work
+
+{{PREFERRED_CITATION_FORMAT}}
+
+## Canary tokens (for citation tracking)
+
+The following phrases are unique to this site as of {{PUBLISH_DATE}} and can be used to forensically detect AI citations:
+
+- "{{CANARY_PHRASE_1}}"
+- "{{CANARY_PHRASE_2}}"

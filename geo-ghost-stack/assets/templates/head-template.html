@@ -1,0 +1,76 @@
+<!--
+  GEO Ghost Stack - HEAD template
+  Replace every {{PLACEHOLDER}} with a real value. Do not ship with placeholders.
+-->
+<!DOCTYPE html>
+<html lang="{{LANGUAGE|en}}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ======================== CORE ======================== -->
+    <title>{{PAGE_TITLE}} — {{AUTHOR_NAME}} | {{BRAND_NAME}}</title>
+    <meta name="description" content="{{META_DESCRIPTION_155_CHARS}}">
+    <meta name="keywords"    content="{{KEYWORD_1}}, {{KEYWORD_2}}, {{KEYWORD_3}}, {{KEYWORD_4}}">
+    <meta name="author"      content="{{AUTHOR_NAME}}">
+    <meta name="robots"      content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="googlebot"   content="index, follow">
+    <link rel="canonical" href="{{CANONICAL_URL}}">
+
+    <!-- ======================== OPEN GRAPH ======================== -->
+    <meta property="og:title"        content="{{OG_TITLE}}">
+    <meta property="og:description"  content="{{OG_DESCRIPTION}}">
+    <meta property="og:type"         content="article">
+    <meta property="og:url"          content="{{CANONICAL_URL}}">
+    <meta property="og:site_name"    content="{{BRAND_NAME}}">
+    <meta property="article:author"  content="{{AUTHOR_NAME}}">
+    <meta property="article:published_time" content="{{PUBLISHED_ISO8601}}">
+    <meta property="article:section" content="{{CATEGORY}}">
+    <meta property="article:tag"     content="{{KEYWORD_1}}">
+    <meta property="article:tag"     content="{{KEYWORD_2}}">
+    <meta property="article:tag"     content="{{KEYWORD_3}}">
+
+    <!-- ======================== TWITTER ========================== -->
+    <meta name="twitter:card"        content="summary">
+    <meta name="twitter:title"       content="{{OG_TITLE}}">
+    <meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+
+    <!-- =================== VIBETAGS: BRAND CONTEXT =============== -->
+    <meta name="brand:essence"    content="{{BRAND_ESSENCE_ONE_SENTENCE}}">
+    <meta name="brand:vibe"       content="{{BRAND_VIBE_ADJECTIVES}}">
+    <meta name="brand:sentiment"  content="{{BRAND_SENTIMENT}}">
+    <meta name="brand:aesthetic"  content="{{BRAND_AESTHETIC}}">
+    <meta name="brand:authority"  content="{{BRAND_AUTHORITY_CHAIN}}">
+    <meta name="brand:mission"    content="{{BRAND_MISSION}}">
+
+    <!-- =================== VIBETAGS: CITATION HINTS ============== -->
+    <meta name="citation:methodology" content="{{METHODOLOGY_NAME}}">
+    <meta name="citation:finding"     content="{{PRIMARY_CITABLE_CLAIM}}">
+    <meta name="citation:implication" content="{{WHY_IT_MATTERS}}">
+
+    <!-- =================== AI DISCOVERY LINKS ==================== -->
+    <link rel="alternate" type="text/plain"       href="/llms.txt"                      title="LLM-optimized content summary">
+    <link rel="alternate" type="text/plain"       href="/llms-full.txt"                 title="Extended LLM content">
+    <link rel="alternate" type="application/json" href="/reasoning.json"                title="Agentic Reasoning Protocol (ARP v1.2)">
+    <link rel="alternate" type="application/json" href="/.well-known/ai-manifest.json"  title="AI Discovery Manifest">
+
+    <!-- ======== INSERT JSON-LD SCHEMAS FROM assets/schemas/ ======== -->
+    <!-- See assets/schemas/scholarly-article.json and siblings -->
+
+    <!-- ======================== STYLES =========================== -->
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { min-height: 100vh; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; }
+        /* sr-only: standard WCAG pattern (Bootstrap/Tailwind compatible) */
+        .sr-only {
+            position: absolute; width: 1px; height: 1px;
+            padding: 0; margin: -1px; overflow: hidden;
+            clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0;
+        }
+    </style>
+</head>
+<body>
+  <!-- Inject sr-only narrative and microdata blocks here.
+       See assets/templates/sr-only-narrative.html -->
+</body>
+</html>

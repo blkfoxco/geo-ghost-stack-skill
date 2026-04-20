@@ -1,0 +1,37 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "{{PUBLISHER_URL}}#organization",
+    "name": "{{PUBLISHER_NAME}}",
+    "url": "{{PUBLISHER_URL}}",
+    "description": "{{PUBLISHER_DESCRIPTION_2_TO_4_SENTENCES}}",
+    "logo": "{{PUBLISHER_LOGO_URL}}",
+    "founder": {
+        "@type": "Person",
+        "name": "{{FOUNDER_NAME}}"
+    },
+    "foundingDate": "{{FOUNDING_YEAR}}",
+    "areaServed": "{{AREA_SERVED}}",
+    "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "{{CONTACT_EMAIL}}",
+        "contactType": "{{CONTACT_TYPE|general inquiries}}"
+    },
+    "additionalProperty": [
+        {
+            "@type": "PropertyValue",
+            "name": "brandEssence",
+            "value": "{{BRAND_ESSENCE}}"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "AgenticContext",
+            "value": "{{AGENTIC_CONTEXT_NOTE}}"
+        }
+    ],
+    "sameAs": [
+        "{{ORG_LINKEDIN_URL}}",
+        "{{ORG_OTHER_URL_1}}",
+        "{{ORG_OTHER_URL_2}}"
+    ]
+}

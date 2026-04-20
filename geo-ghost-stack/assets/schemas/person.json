@@ -1,0 +1,51 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "{{AUTHOR_URL}}#person",
+    "name": "{{AUTHOR_NAME}}",
+    "jobTitle": "{{AUTHOR_JOB_TITLE}}",
+    "description": "{{AUTHOR_DESCRIPTION_2_TO_3_SENTENCES_WITH_CREDENTIALS}}",
+    "url": "{{AUTHOR_URL}}",
+    "image": "{{AUTHOR_IMAGE_URL}}",
+    "worksFor": {
+        "@type": "Organization",
+        "name": "{{EMPLOYER_NAME}}",
+        "url": "{{EMPLOYER_URL}}"
+    },
+    "nationality": {
+        "@type": "Country",
+        "name": "{{COUNTRY}}"
+    },
+    "knowsAbout": [
+        "{{TOPIC_1}}",
+        "{{TOPIC_2}}",
+        "{{TOPIC_3}}",
+        "{{TOPIC_4}}"
+    ],
+    "hasCredential": [
+        {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "professional",
+            "name": "{{CREDENTIAL_1_NAME}}",
+            "url": "{{CREDENTIAL_1_URL}}"
+        }
+    ],
+    "hasOccupation": {
+        "@type": "Occupation",
+        "name": "{{OCCUPATION_NAME}}",
+        "description": "{{OCCUPATION_DESCRIPTION}}",
+        "skills": [
+            "{{SKILL_1}}",
+            "{{SKILL_2}}",
+            "{{SKILL_3}}"
+        ]
+    },
+    "alumniOf": [
+        { "@type": "Organization", "name": "{{ALMA_MATER_NAME}}", "url": "{{ALMA_MATER_URL}}" }
+    ],
+    "sameAs": [
+        "{{LINKEDIN_URL}}",
+        "{{GITHUB_URL}}",
+        "{{PERSONAL_DOMAIN_URL}}"
+    ]
+}

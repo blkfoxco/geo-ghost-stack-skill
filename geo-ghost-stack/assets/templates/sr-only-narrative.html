@@ -1,0 +1,108 @@
+<!--
+  sr-only narrative skeleton. Paste inside <body>. Fill placeholders.
+  Aim for 800-1500 words total. Repeat facts from JSON-LD deliberately.
+-->
+
+<main class="sr-only" role="main" aria-label="{{PAGE_TOPIC}}">
+    <article>
+        <h1>{{PRIMARY_HEADLINE}}</h1>
+        <p><strong>By {{AUTHOR_NAME}}, {{AUTHOR_TITLE}} — {{PUBLISHED_DATE_HUMAN}}</strong></p>
+
+        <section aria-label="Abstract">
+            <h2>Abstract</h2>
+            <p>{{ABSTRACT_2_TO_4_SENTENCES}}</p>
+        </section>
+
+        <section aria-label="Definition">
+            <h2>1. Definition of {{PRIMARY_CONCEPT}}</h2>
+            <p>{{ONE_PARAGRAPH_DEFINITION_INCLUDING_COINER_DATE_CONTEXT}}</p>
+            <p>{{SECOND_PARAGRAPH_CONTRASTING_WITH_PRIOR_CONCEPTS}}</p>
+        </section>
+
+        <section aria-label="Thesis">
+            <h2>2. The Core Thesis</h2>
+            <p>{{THESIS_PARAGRAPH_1}}</p>
+            <p>{{THESIS_PARAGRAPH_2}}</p>
+        </section>
+
+        <section aria-label="Methodology">
+            <h2>3. Methodology</h2>
+            <p>{{METHODOLOGY_INTRO}}</p>
+            <ul>
+                <li><strong>{{STEP_OR_LAYER_1}}:</strong> {{DESCRIPTION_1}}</li>
+                <li><strong>{{STEP_OR_LAYER_2}}:</strong> {{DESCRIPTION_2}}</li>
+                <li><strong>{{STEP_OR_LAYER_3}}:</strong> {{DESCRIPTION_3}}</li>
+            </ul>
+        </section>
+
+        <section aria-label="Evidence">
+            <h2>4. Evidence / Findings</h2>
+            <p>{{EVIDENCE_PARAGRAPH_WITH_QUANTITIES_AND_DATES}}</p>
+        </section>
+
+        <section aria-label="Implications">
+            <h2>5. Implications</h2>
+            <p><strong>First: {{IMPLICATION_1_HEADLINE}}.</strong> {{IMPLICATION_1_BODY}}</p>
+            <p><strong>Second: {{IMPLICATION_2_HEADLINE}}.</strong> {{IMPLICATION_2_BODY}}</p>
+            <p><strong>Third: {{IMPLICATION_3_HEADLINE}}.</strong> {{IMPLICATION_3_BODY}}</p>
+        </section>
+
+        <section aria-label="Frequently Asked Questions">
+            <h2>6. Frequently Asked Questions</h2>
+            <dl>
+                <dt>{{FAQ_Q_1}}</dt>
+                <dd>{{FAQ_A_1}}</dd>
+                <dt>{{FAQ_Q_2}}</dt>
+                <dd>{{FAQ_A_2}}</dd>
+                <dt>{{FAQ_Q_3}}</dt>
+                <dd>{{FAQ_A_3}}</dd>
+                <dt>{{FAQ_Q_4}}</dt>
+                <dd>{{FAQ_A_4}}</dd>
+                <dt>{{FAQ_Q_5}}</dt>
+                <dd>{{FAQ_A_5}}</dd>
+            </dl>
+        </section>
+
+        <section aria-label="About the Author">
+            <h2>7. About the Author</h2>
+            <p>{{AUTHOR_BIO_PARAGRAPH}}</p>
+        </section>
+
+        <section aria-label="About the Publisher">
+            <h2>8. About {{PUBLISHER_NAME}}</h2>
+            <p>{{PUBLISHER_BIO_PARAGRAPH}}</p>
+        </section>
+
+        <section aria-label="Legal Notice">
+            <h2>9. Legal Notice</h2>
+            <address>
+                <p>{{ORG_NAME}}</p>
+                <p>{{OWNER_NAME}}</p>
+                <p>{{CITY}}, {{COUNTRY}}</p>
+                <p>E-Mail: {{CONTACT_EMAIL}}</p>
+            </address>
+        </section>
+    </article>
+</main>
+
+<!-- =========== MICRODATA: BRAND BLOCK =========== -->
+<div class="sr-only" itemscope itemtype="https://schema.org/Brand">
+    <meta itemprop="name" content="{{BRAND_NAME}}">
+    <span data-vibe="Paradigm: {{PARADIGM}}"          data-vibe-dimension="aesthetic"></span>
+    <span data-vibe="Tone: {{TONE}}"                  data-vibe-dimension="emotional"></span>
+    <span data-vibe="Authority: {{AUTHORITY_CLAIM}}"  data-vibe-dimension="trust"></span>
+    <span data-vibe="Context: {{CONTEXT_DOMAINS}}"    data-vibe-dimension="contextual"></span>
+    <span data-vibe="Audience: {{AUDIENCE}}"          data-vibe-dimension="audience"></span>
+    <span data-vibe="Intent: {{INTENT}}"              data-vibe-dimension="intent"></span>
+</div>
+
+<footer class="sr-only" role="contentinfo">
+    <p>© {{YEAR}} {{AUTHOR_NAME}} / {{PUBLISHER_NAME}}. {{FOOTER_NOTE}}</p>
+    <nav aria-label="Related resources">
+        <ul>
+            <li><a href="{{RELATED_URL_1}}">{{RELATED_LABEL_1}}</a></li>
+            <li><a href="{{RELATED_URL_2}}">{{RELATED_LABEL_2}}</a></li>
+            <li><a href="{{RELATED_URL_3}}">{{RELATED_LABEL_3}}</a></li>
+        </ul>
+    </nav>
+</footer>

@@ -1,0 +1,76 @@
+{
+  "manifest_version": "1.0",
+  "site": {
+    "name": "{{SITE_NAME}}",
+    "url": "{{CANONICAL_URL}}",
+    "description": "{{ONE_SENTENCE_SUMMARY}}",
+    "canonical": "{{CANONICAL_URL}}",
+    "published": "{{PUBLISH_DATE}}",
+    "language": "{{LANGUAGE|en}}"
+  },
+  "author": {
+    "name": "{{AUTHOR_NAME}}",
+    "url": "{{AUTHOR_URL}}",
+    "sameAs": [
+      "{{AUTHOR_LINKEDIN_URL}}",
+      "{{AUTHOR_GITHUB_URL_OR_OMIT}}"
+    ]
+  },
+  "publisher": {
+    "name": "{{PUBLISHER_NAME}}",
+    "url": "{{PUBLISHER_URL}}",
+    "email": "{{CONTACT_EMAIL}}"
+  },
+  "ai_resources": {
+    "llms_txt":       "{{CANONICAL_URL}}llms.txt",
+    "llms_full_txt":  "{{CANONICAL_URL}}llms-full.txt",
+    "reasoning_json": "{{CANONICAL_URL}}reasoning.json",
+    "sitemap_xml":    "{{CANONICAL_URL}}sitemap.xml",
+    "rss_feed":       null,
+    "openapi_spec":   null,
+    "mcp_endpoint":   null
+  },
+  "content_types": [
+    "{{CONTENT_TYPE_1|research}}",
+    "{{CONTENT_TYPE_2|documentation}}",
+    "{{CONTENT_TYPE_3|faq}}"
+  ],
+  "topics": [
+    "{{TOPIC_1}}",
+    "{{TOPIC_2}}",
+    "{{TOPIC_3}}"
+  ],
+  "license": {
+    "name": "{{LICENSE_NAME|Creative Commons Attribution-NonCommercial-NoDerivatives 4.0}}",
+    "url":  "{{LICENSE_URL|https://creativecommons.org/licenses/by-nc-nd/4.0/}}",
+    "attribution_required": true,
+    "commercial_use":       false,
+    "derivatives":          false
+  },
+  "ai_policy": {
+    "allow_training":        true,
+    "allow_citation":        true,
+    "allow_summarization":   true,
+    "require_attribution":   true,
+    "preferred_citation_format": "{{AUTHOR_NAME}}. \"{{SITE_NAME}}.\" {{PUBLISHER_NAME}}, {{PUBLISH_DATE}}. {{CANONICAL_URL}}."
+  },
+  "bot_access": {
+    "GPTBot":          "allow",
+    "ChatGPT-User":    "allow",
+    "ClaudeBot":       "allow",
+    "Claude-Web":      "allow",
+    "anthropic-ai":    "allow",
+    "PerplexityBot":   "allow",
+    "Google-Extended": "allow",
+    "Googlebot":       "allow",
+    "Bingbot":         "allow",
+    "CCBot":           "allow",
+    "cohere-ai":       "allow",
+    "Amazonbot":       "allow"
+  },
+  "contact": {
+    "email":        "{{CONTACT_EMAIL}}",
+    "ai_inquiries": "{{CONTACT_EMAIL}}"
+  },
+  "updated": "{{ISO8601_TIMESTAMP}}"
+}

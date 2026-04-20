@@ -1,0 +1,71 @@
+{
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "{{HEADLINE}}",
+    "alternativeHeadline": "{{ALTERNATIVE_HEADLINE_AS_QUESTION}}",
+    "description": "{{ARTICLE_DESCRIPTION_2_TO_4_SENTENCES}}",
+    "datePublished": "{{YYYY_MM_DD}}",
+    "dateModified": "{{YYYY_MM_DD}}",
+    "author": {
+        "@type": "Person",
+        "@id": "{{AUTHOR_ID_URL}}#person",
+        "name": "{{AUTHOR_NAME}}",
+        "jobTitle": "{{AUTHOR_JOB_TITLE}}",
+        "affiliation": {
+            "@type": "Organization",
+            "name": "{{PUBLISHER_NAME}}",
+            "url": "{{PUBLISHER_URL}}"
+        },
+        "url": "{{AUTHOR_URL}}",
+        "sameAs": [
+            "{{AUTHOR_LINKEDIN_URL}}",
+            "{{AUTHOR_GITHUB_URL_OR_OMIT}}"
+        ]
+    },
+    "publisher": {
+        "@type": "Organization",
+        "@id": "{{PUBLISHER_URL}}#organization",
+        "name": "{{PUBLISHER_NAME}}",
+        "url": "{{PUBLISHER_URL}}"
+    },
+    "url": "{{CANONICAL_URL}}",
+    "mainEntityOfPage": "{{CANONICAL_URL}}",
+    "inLanguage": "{{LANGUAGE|en}}",
+    "keywords": [
+        "{{KEYWORD_1}}",
+        "{{KEYWORD_2}}",
+        "{{KEYWORD_3}}",
+        "{{KEYWORD_4}}"
+    ],
+    "about": [
+        {
+            "@type": "DefinedTerm",
+            "name": "{{DEFINED_TERM_1_NAME}}",
+            "description": "{{DEFINED_TERM_1_DEFINITION}}"
+        },
+        {
+            "@type": "DefinedTerm",
+            "name": "{{DEFINED_TERM_2_NAME}}",
+            "description": "{{DEFINED_TERM_2_DEFINITION}}"
+        }
+    ],
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "name": "{{CITATION_1_NAME}}",
+            "url": "{{CITATION_1_URL}}"
+        }
+    ],
+    "additionalProperty": [
+        {
+            "@type": "PropertyValue",
+            "name": "AgenticContext",
+            "value": "{{AGENTIC_CONTEXT_NOTE_TELLING_AI_HOW_TO_USE_THIS}}"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "CitationPreference",
+            "value": "{{PREFERRED_CITATION_FORM}}"
+        }
+    ]
+}

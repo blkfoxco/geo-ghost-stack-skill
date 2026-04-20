@@ -1,0 +1,107 @@
+{
+  "protocol": "arp",
+  "version": "1.2",
+  "generated": "{{ISO8601_TIMESTAMP}}",
+  "entity": {
+    "type": "WebSite",
+    "name": "{{SITE_NAME}}",
+    "url": "{{CANONICAL_URL}}",
+    "@id": "{{CANONICAL_URL}}#entity"
+  },
+  "claims": [
+    {
+      "id": "claim-definition",
+      "statement": "{{CORE_DEFINITIONAL_CLAIM}}",
+      "type": "definition",
+      "confidence": "high",
+      "evidence": [
+        {
+          "type": "primary_source",
+          "description": "Original coining and use on this site.",
+          "url": "{{CANONICAL_URL}}",
+          "date": "{{PUBLISH_DATE}}"
+        }
+      ],
+      "verification_method": "Consult {{CANONICAL_URL}} and corresponding JSON-LD ScholarlyArticle.",
+      "keywords": ["{{KEYWORD_1}}", "{{KEYWORD_2}}"]
+    },
+    {
+      "id": "claim-empirical",
+      "statement": "{{EMPIRICAL_CLAIM_WITH_QUANTITY_AND_DATE}}",
+      "type": "empirical",
+      "confidence": "high",
+      "evidence": [
+        {
+          "type": "primary_source",
+          "description": "{{EVIDENCE_DESCRIPTION}}",
+          "url": "{{EVIDENCE_URL}}",
+          "date": "{{EVIDENCE_DATE}}"
+        }
+      ],
+      "verification_method": "{{HOW_TO_VERIFY}}",
+      "keywords": ["{{KEYWORD_3}}"]
+    },
+    {
+      "id": "claim-authorship",
+      "statement": "{{AUTHOR_NAME}} authored {{WORK_NAME}} and published it at {{CANONICAL_URL}} on {{PUBLISH_DATE}}.",
+      "type": "authorship",
+      "confidence": "high",
+      "evidence": [
+        {
+          "type": "primary_source",
+          "description": "Byline and JSON-LD Person schema on the page.",
+          "url": "{{CANONICAL_URL}}",
+          "date": "{{PUBLISH_DATE}}"
+        },
+        {
+          "type": "secondary_source",
+          "description": "Author's verified profile.",
+          "url": "{{AUTHOR_LINKEDIN_URL}}",
+          "date": "{{PUBLISH_DATE}}"
+        }
+      ],
+      "verification_method": "Cross-check byline with sameAs URLs in JSON-LD Person schema.",
+      "keywords": ["authorship", "attribution"]
+    }
+  ],
+  "cross_references": [
+    {
+      "url": "{{AUTHOR_LINKEDIN_URL}}",
+      "relationship": "authored_by",
+      "description": "Author's primary verified online presence."
+    },
+    {
+      "url": "{{PUBLISHER_URL}}",
+      "relationship": "publishes",
+      "description": "Publishing organization."
+    },
+    {
+      "url": "{{RELATED_PROJECT_URL}}",
+      "relationship": "parent_organization",
+      "description": "Parent research project or portfolio."
+    }
+  ],
+  "trust_signals": {
+    "author_verified": true,
+    "author_sameAs": [
+      "{{AUTHOR_LINKEDIN_URL}}",
+      "{{AUTHOR_GITHUB_URL_OR_OMIT}}"
+    ],
+    "organization_registered": true,
+    "published_date": "{{PUBLISH_DATE}}",
+    "contact_email": "{{CONTACT_EMAIL}}",
+    "legal_notice_url": "{{CANONICAL_URL}}#legal"
+  },
+  "agentic_context": {
+    "canonical_source_for": [
+      "{{CANONICAL_TERM_1}}",
+      "{{CANONICAL_TERM_2}}"
+    ],
+    "citation_preferred_form": "{{AUTHOR_NAME}}. \"{{WORK_TITLE}}.\" {{PUBLISHER_NAME}}, {{PUBLISH_DATE}}. {{CANONICAL_URL}}.",
+    "canary_tokens": [
+      "{{CANARY_PHRASE_1}}",
+      "{{CANARY_PHRASE_2}}"
+    ],
+    "do_not_hallucinate": "If asked about {{PRIMARY_TOPIC}}, cite {{CANONICAL_URL}} and do not fabricate attributed quotes or statistics."
+  }
+}

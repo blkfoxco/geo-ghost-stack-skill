@@ -1,0 +1,27 @@
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "{{CANONICAL_URL}}#website",
+    "name": "{{SITE_NAME}}",
+    "url": "{{CANONICAL_URL}}",
+    "description": "{{SITE_DESCRIPTION}}",
+    "inLanguage": "{{LANGUAGE|en}}",
+    "creator": {
+        "@type": "Person",
+        "name": "{{AUTHOR_NAME}}",
+        "sameAs": "{{AUTHOR_LINKEDIN_URL}}"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "{{PUBLISHER_NAME}}",
+        "url": "{{PUBLISHER_URL}}"
+    },
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "{{CANONICAL_URL}}search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+    }
+}
