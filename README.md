@@ -128,6 +128,7 @@ Works with Claude Code, Claude Agent SDK, Codex CLI, Cursor, OpenClaw, and any a
 - **ARP Protocol:** [arp-protocol.org](https://arp-protocol.org)
 - **IETF Draft:** [draft-deforth-arp-00](https://datatracker.ietf.org/doc/draft-deforth-arp/)
 - **llms.txt spec:** [llmstxt.org](https://llmstxt.org)
+- **Case study — Ghost Stack in production:** [The Invisible Website That Fooled Every AI](https://openclawphnompenh.com/blog/the-invisible-website-that-fooled-every-ai) — real-world breakdown of how the Seven-Layer Ghost Stack was applied to a live service site, with before/after AI citation results
 
 ## License
 
